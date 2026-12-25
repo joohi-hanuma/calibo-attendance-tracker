@@ -106,12 +106,3 @@ Set your MySQL test database credentials in `.env` (or `TEST_DATABASE_URL`), the
 ```powershell
 pytest -v
 ```
-
-## Documentation Deliverables
-- [BRD Requirement Checklist](docs/brd_requirement_checklist.md)
-- [Architecture, Use Case, DFD & ER Diagrams](docs/architecture.md)
-- [Database Documentation](docs/database_documentation.md)
-- [REST API Documentation](docs/api_documentation.md)
-- [UI Wireframes](docs/ui_wireframes.md)
-- [Testing Documentation](docs/testing_documentation.md)
-- [Final Project Report](docs/final_project_report.md)
