@@ -1,6 +1,6 @@
 # Calibo AI Academy – Attendance and Leave Tracking System
 
-A complete, responsive, role-based web application built according to the official 22-page **Calibo AI Academy Business Requirement Document (BRD)**.
+A complete, responsive, role-based web application built  **Calibo AI Academy Business Requirement Document (BRD)**.
 
 ## Technology Stack
 - **Frontend:** HTML5, CSS3 (custom responsive design system), Vanilla JavaScript, pure SVG charts
