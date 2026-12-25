@@ -92,7 +92,7 @@ The login page also includes one-click quick-fill buttons for each role.
 
 *(All sample records are fictional demo data — no real personal information is used.)*
 
-## Attendance Calculation Rule (BRD Section 5.6)
+## Attendance Calculation
 ```text
 Countable Working Days = Total Working Days − Approved Leave Days
 Attendance Percentage  = ((Present Days + Late Days) / Countable Working Days) × 100
