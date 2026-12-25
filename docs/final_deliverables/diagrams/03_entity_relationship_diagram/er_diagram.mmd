@@ -1,0 +1,175 @@
+erDiagram
+    USERS {
+        INT id "PK"
+        VARCHAR_64 username "UK"
+        VARCHAR_160 email "UK"
+        VARCHAR_255 password_hash
+        ENUM_admin__trainer__learner role
+        VARCHAR_150 full_name
+        VARCHAR_20 phone
+        TINYINT_1 is_active
+        INT session_version
+        DATETIME last_login_at
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    TRAINERS {
+        INT id "PK"
+        INT user_id "FK,UK"
+        VARCHAR_32 trainer_code "UK"
+        VARCHAR_150 specialization
+        DATE joining_date
+        ENUM_active__inactive status
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    LEARNERS {
+        INT id "PK"
+        INT user_id "FK,UK"
+        VARCHAR_32 learner_code "UK"
+        DATE joining_date
+        ENUM_active__inactive status
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    BATCHES {
+        INT id "PK"
+        VARCHAR_32 batch_code "UK"
+        VARCHAR_120 batch_name "UK"
+        VARCHAR_150 course_name
+        VARCHAR_255 description
+        DATE start_date
+        DATE end_date
+        ENUM_active__completed__inactive status
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    TRAINER_BATCHES {
+        INT id "PK"
+        INT trainer_id "FK"
+        INT batch_id "FK"
+        DATE assigned_date
+        DATE unassigned_date
+        TINYINT_1 is_active
+        DATETIME created_at
+    }
+    LEARNER_BATCHES {
+        INT id "PK"
+        INT learner_id "FK"
+        INT batch_id "FK"
+        DATE start_date
+        DATE end_date
+        TINYINT_1 is_active
+        VARCHAR_255 transfer_reason
+        DATETIME created_at
+    }
+    LEAVE_APPLICATIONS {
+        INT id "PK"
+        INT learner_id "FK"
+        INT batch_id "FK"
+        ENUM_full_day__half_day duration_type
+        ENUM_morning__afternoon half_day_session
+        DATE from_date
+        DATE to_date
+        DECIMAL_5__2 total_days
+        TEXT reason
+        VARCHAR_255 document_original_name
+        VARCHAR_255 document_stored_name
+        VARCHAR_100 document_mime_type
+        ENUM_pending__approved__rejected__cancelled status
+        DATETIME submitted_at
+        INT reviewed_by "FK"
+        DATETIME reviewed_at
+        TEXT reviewer_remarks
+        DATETIME updated_at
+    }
+    LEAVE_APPROVALS {
+        INT id "PK"
+        INT leave_application_id "FK"
+        INT reviewer_id "FK"
+        ENUM_approved__rejected__cancelled action
+        TEXT remarks
+        DATETIME action_at
+    }
+    ATTENDANCE {
+        INT id "PK"
+        INT learner_id "FK"
+        INT batch_id "FK"
+        DATE attendance_date
+        ENUM_present__absent__late__on_leave status
+        INT leave_application_id "FK"
+        TINYINT_1 is_half_day_leave
+        ENUM_present__absent half_day_other_status
+        VARCHAR_255 remarks
+        INT marked_by "FK"
+        INT updated_by "FK"
+        DATETIME marked_at
+        DATETIME updated_at
+    }
+    ATTENDANCE_AUDIT_LOGS {
+        INT id "PK"
+        INT attendance_id "FK"
+        INT changed_by "FK"
+        VARCHAR_20 previous_status
+        VARCHAR_20 new_status
+        VARCHAR_255 previous_remarks
+        VARCHAR_255 new_remarks
+        VARCHAR_255 reason
+        VARCHAR_40 source
+        DATETIME changed_at
+    }
+    HOLIDAYS {
+        INT id "PK"
+        DATE holiday_date "UK"
+        VARCHAR_120 name
+        ENUM_national__academy__non_working holiday_type
+        VARCHAR_255 description
+        INT created_by "FK"
+        DATETIME created_at
+    }
+    NOTIFICATIONS {
+        INT id "PK"
+        INT user_id "FK"
+        VARCHAR_150 title
+        TEXT message
+        VARCHAR_40 category
+        VARCHAR_255 link
+        TINYINT_1 is_read
+        DATETIME created_at
+    }
+    SYSTEM_SETTINGS {
+        VARCHAR_64 setting_key "PK"
+        VARCHAR_255 setting_value
+        VARCHAR_255 description
+        INT updated_by "FK"
+        DATETIME updated_at
+    }
+    PASSWORD_RESET_TOKENS {
+        INT id "PK"
+        INT user_id "FK"
+        VARCHAR_128 token_hash "UK"
+        DATETIME expires_at
+        DATETIME used_at
+        DATETIME created_at
+    }
+    USERS ||--o| TRAINERS : "user_id (UNIQUE)"
+    USERS ||--o| LEARNERS : "user_id (UNIQUE)"
+    USERS ||--o{ PASSWORD_RESET_TOKENS : "user_id"
+    USERS ||--o{ NOTIFICATIONS : "user_id"
+    USERS |o--o{ HOLIDAYS : "created_by"
+    USERS |o--o{ SYSTEM_SETTINGS : "updated_by"
+    USERS |o--o{ LEAVE_APPLICATIONS : "reviewed_by"
+    USERS ||--o{ LEAVE_APPROVALS : "reviewer_id"
+    USERS ||--o{ ATTENDANCE : "marked_by / updated_by"
+    USERS ||--o{ ATTENDANCE_AUDIT_LOGS : "changed_by"
+    TRAINERS ||--o{ TRAINER_BATCHES : "trainer_id"
+    BATCHES ||--o{ TRAINER_BATCHES : "batch_id"
+    LEARNERS ||--o{ LEARNER_BATCHES : "learner_id"
+    BATCHES ||--o{ LEARNER_BATCHES : "batch_id"
+    LEARNERS ||--o{ LEAVE_APPLICATIONS : "learner_id"
+    BATCHES ||--o{ LEAVE_APPLICATIONS : "batch_id"
+    LEAVE_APPLICATIONS ||--o{ LEAVE_APPROVALS : "leave_application_id"
+    LEAVE_APPLICATIONS |o--o{ ATTENDANCE : "leave_application_id"
+    LEARNERS ||--o{ ATTENDANCE : "learner_id"
+    BATCHES ||--o{ ATTENDANCE : "batch_id"
+    ATTENDANCE ||--o{ ATTENDANCE_AUDIT_LOGS : "attendance_id"

@@ -1,0 +1,38 @@
+@startuml DFD_Level2_Leave
+left to right direction
+skinparam shadowing false
+rectangle "Learner" as Learner
+rectangle "Trainer" as Trainer
+rectangle "Admin" as Admin
+card "4.1 Validate Dates, Policy & Overlap" as P41
+card "4.2 Validate & Store Document" as P42
+card "4.3 Create Pending Leave & Alert" as P43
+card "4.4 Verify Reviewer Authority" as P44
+card "4.5 Record Decision" as P45
+card "4.6 Sync Approved Leave" as P46
+database "D2: learner_batches / holidays" as D2
+database "D3: attendance / audit_logs" as D3
+database "D4a: leave_applications" as D4a
+database "D4b: leave_approvals" as D4b
+database "D5: notifications" as D5
+database "D6: system_settings" as D6
+folder "FS: uploads/" as FS
+
+Learner --> P41
+P41 --> P42
+P42 --> P43
+P42 --> FS
+P43 --> D4a
+P43 --> D5
+D2 --> P41
+D6 --> P41
+D6 --> P44
+Trainer --> P44
+Admin --> P44
+P44 --> P45
+Learner ..> P45 : Cancel Pending
+P45 --> D4b
+P45 --> D5
+P45 --> P46
+P46 --> D3
+@enduml

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ code }} – {{ title }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body style="display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px">
+  <div class="card" style="max-width:440px;text-align:center;padding:38px 30px">
+    <div style="font-size:48px;font-weight:800;color:var(--primary);line-height:1">{{ code }}</div>
+    <h1 style="margin:10px 0 8px;font-size:20px">{{ title }}</h1>
+    <p style="color:var(--text-secondary);margin:0 0 22px">{{ message }}</p>
+    <a href="/" class="btn btn-primary">Return to Portal</a>
+  </div>
+</body>
+</html>

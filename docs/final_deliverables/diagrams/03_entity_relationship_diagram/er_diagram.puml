@@ -1,0 +1,195 @@
+@startuml Calibo_ER_Diagram
+hide circle
+skinparam linetype ortho
+skinparam shadowing false
+
+entity "users" as users {
+  * id : INT <<PK>>
+  * username : VARCHAR(64) <<UK>>
+  * email : VARCHAR(160) <<UK>>
+  * password_hash : VARCHAR(255)
+  * role : ENUM('admin', 'trainer', 'learner')
+  * full_name : VARCHAR(150)
+    phone : VARCHAR(20)
+  * is_active : TINYINT(1)
+  * session_version : INT
+    last_login_at : DATETIME
+  * created_at : DATETIME
+  * updated_at : DATETIME
+}
+
+entity "trainers" as trainers {
+  * id : INT <<PK>>
+  * user_id : INT <<FK,UK>>
+  * trainer_code : VARCHAR(32) <<UK>>
+    specialization : VARCHAR(150)
+  * joining_date : DATE
+  * status : ENUM('active', 'inactive')
+  * created_at : DATETIME
+  * updated_at : DATETIME
+}
+
+entity "learners" as learners {
+  * id : INT <<PK>>
+  * user_id : INT <<FK,UK>>
+  * learner_code : VARCHAR(32) <<UK>>
+  * joining_date : DATE
+  * status : ENUM('active', 'inactive')
+  * created_at : DATETIME
+  * updated_at : DATETIME
+}
+
+entity "batches" as batches {
+  * id : INT <<PK>>
+  * batch_code : VARCHAR(32) <<UK>>
+  * batch_name : VARCHAR(120) <<UK>>
+  * course_name : VARCHAR(150)
+    description : VARCHAR(255)
+  * start_date : DATE
+    end_date : DATE
+  * status : ENUM('active', 'completed', 'inactive')
+  * created_at : DATETIME
+  * updated_at : DATETIME
+}
+
+entity "trainer_batches" as trainer_batches {
+  * id : INT <<PK>>
+  * trainer_id : INT <<FK>>
+  * batch_id : INT <<FK>>
+  * assigned_date : DATE
+    unassigned_date : DATE
+  * is_active : TINYINT(1)
+  * created_at : DATETIME
+}
+
+entity "learner_batches" as learner_batches {
+  * id : INT <<PK>>
+  * learner_id : INT <<FK>>
+  * batch_id : INT <<FK>>
+  * start_date : DATE
+    end_date : DATE
+  * is_active : TINYINT(1)
+    transfer_reason : VARCHAR(255)
+  * created_at : DATETIME
+}
+
+entity "leave_applications" as leave_applications {
+  * id : INT <<PK>>
+  * learner_id : INT <<FK>>
+  * batch_id : INT <<FK>>
+  * duration_type : ENUM('full_day', 'half_day')
+    half_day_session : ENUM('morning', 'afternoon')
+  * from_date : DATE
+  * to_date : DATE
+  * total_days : DECIMAL(5, 2)
+  * reason : TEXT
+    document_original_name : VARCHAR(255)
+    document_stored_name : VARCHAR(255)
+    document_mime_type : VARCHAR(100)
+  * status : ENUM('pending', 'approved', 'rejected', 'cancelled')
+  * submitted_at : DATETIME
+    reviewed_by : INT <<FK>>
+    reviewed_at : DATETIME
+    reviewer_remarks : TEXT
+  * updated_at : DATETIME
+}
+
+entity "leave_approvals" as leave_approvals {
+  * id : INT <<PK>>
+  * leave_application_id : INT <<FK>>
+  * reviewer_id : INT <<FK>>
+  * action : ENUM('approved', 'rejected', 'cancelled')
+    remarks : TEXT
+  * action_at : DATETIME
+}
+
+entity "attendance" as attendance {
+  * id : INT <<PK>>
+  * learner_id : INT <<FK>>
+  * batch_id : INT <<FK>>
+  * attendance_date : DATE
+  * status : ENUM('present', 'absent', 'late', 'on_leave')
+    leave_application_id : INT <<FK>>
+  * is_half_day_leave : TINYINT(1)
+    half_day_other_status : ENUM('present', 'absent')
+    remarks : VARCHAR(255)
+  * marked_by : INT <<FK>>
+    updated_by : INT <<FK>>
+  * marked_at : DATETIME
+  * updated_at : DATETIME
+}
+
+entity "attendance_audit_logs" as attendance_audit_logs {
+  * id : INT <<PK>>
+  * attendance_id : INT <<FK>>
+  * changed_by : INT <<FK>>
+    previous_status : VARCHAR(20)
+  * new_status : VARCHAR(20)
+    previous_remarks : VARCHAR(255)
+    new_remarks : VARCHAR(255)
+  * reason : VARCHAR(255)
+  * source : VARCHAR(40)
+  * changed_at : DATETIME
+}
+
+entity "holidays" as holidays {
+  * id : INT <<PK>>
+  * holiday_date : DATE <<UK>>
+  * name : VARCHAR(120)
+  * holiday_type : ENUM('national', 'academy', 'non_working')
+    description : VARCHAR(255)
+    created_by : INT <<FK>>
+  * created_at : DATETIME
+}
+
+entity "notifications" as notifications {
+  * id : INT <<PK>>
+  * user_id : INT <<FK>>
+  * title : VARCHAR(150)
+  * message : TEXT
+  * category : VARCHAR(40)
+    link : VARCHAR(255)
+  * is_read : TINYINT(1)
+  * created_at : DATETIME
+}
+
+entity "system_settings" as system_settings {
+  * setting_key : VARCHAR(64) <<PK>>
+  * setting_value : VARCHAR(255)
+  * description : VARCHAR(255)
+    updated_by : INT <<FK>>
+  * updated_at : DATETIME
+}
+
+entity "password_reset_tokens" as password_reset_tokens {
+  * id : INT <<PK>>
+  * user_id : INT <<FK>>
+  * token_hash : VARCHAR(128) <<UK>>
+  * expires_at : DATETIME
+    used_at : DATETIME
+  * created_at : DATETIME
+}
+
+users ||--o| trainers : "user_id (RESTRICT/CASCADE)"
+users ||--o| learners : "user_id (RESTRICT/CASCADE)"
+trainers ||--o{ trainer_batches : "trainer_id (CASCADE/CASCADE)"
+batches ||--o{ trainer_batches : "batch_id (CASCADE/CASCADE)"
+learners ||--o{ learner_batches : "learner_id (CASCADE/CASCADE)"
+batches ||--o{ learner_batches : "batch_id (RESTRICT/CASCADE)"
+learners ||--o{ leave_applications : "learner_id (CASCADE/CASCADE)"
+batches ||--o{ leave_applications : "batch_id (RESTRICT/CASCADE)"
+users |o--o{ leave_applications : "reviewed_by (SET NULL/CASCADE)"
+leave_applications ||--o{ leave_approvals : "leave_application_id (CASCADE/CASCADE)"
+users ||--o{ leave_approvals : "reviewer_id (RESTRICT/CASCADE)"
+learners ||--o{ attendance : "learner_id (CASCADE/CASCADE)"
+batches ||--o{ attendance : "batch_id (RESTRICT/CASCADE)"
+leave_applications |o--o{ attendance : "leave_application_id (SET NULL/CASCADE)"
+users ||--o{ attendance : "marked_by (RESTRICT/CASCADE)"
+users |o--o{ attendance : "updated_by (SET NULL/CASCADE)"
+attendance ||--o{ attendance_audit_logs : "attendance_id (CASCADE/CASCADE)"
+users ||--o{ attendance_audit_logs : "changed_by (RESTRICT/CASCADE)"
+users |o--o{ holidays : "created_by (SET NULL/CASCADE)"
+users ||--o{ notifications : "user_id (CASCADE/CASCADE)"
+users |o--o{ system_settings : "updated_by (SET NULL/CASCADE)"
+users ||--o{ password_reset_tokens : "user_id (CASCADE/CASCADE)"
+@enduml

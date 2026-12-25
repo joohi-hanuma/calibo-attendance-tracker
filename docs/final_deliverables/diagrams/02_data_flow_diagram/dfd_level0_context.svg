@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+  <defs>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1B2150" flood-opacity="0.08"/>
+    </filter>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#141942"/>
+      <stop offset="65%" stop-color="#212867"/>
+      <stop offset="100%" stop-color="#3E32A8"/>
+    </linearGradient>
+    <linearGradient id="cOuter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <!-- Standard filled arrow -->
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1B2150"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#4B3AD6"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0E948F"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrowOpen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#4B3AD6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrowOpenTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#0E948F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Crisp white A4 background & outer border -->
+  <rect x="0" y="0" width="1600" height="1131" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="1568" height="1099" rx="12" fill="#FFFFFF" stroke="#CBD5E9" stroke-width="1.6"/>
+
+  <!-- Top Academic Banner -->
+  <rect x="16" y="16" width="1568" height="74" rx="12" fill="url(#headGrad)"/>
+  <rect x="16" y="72" width="1568" height="18" fill="url(#headGrad)"/>
+
+  <!-- Calibo Mini Logo Emblem -->
+  <g transform="translate(36, 31)">
+    <path d="M30 8A14 14 0 1 0 30 34" stroke="url(#cOuter)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+    <path d="M26 13A8.5 8.5 0 1 0 26 29" stroke="#C4B5FD" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+    <circle cx="31" cy="21" r="2.3" fill="#2DD4BF"/>
+  </g>
+  <text x="82" y="48" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" letter-spacing="-0.3">Data Flow Diagram — Level 0 (Context Diagram)</text>
+  <text x="82" y="70" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="13" font-weight="500" fill="#CFD9FA">Calibo AI Academy – Attendance and Leave Tracking System | External Entities &amp; System Boundary</text>
+
+  <!-- Right Document Badge -->
+  <rect x="1390" y="31" width="174" height="44" rx="8" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+  <text x="1477" y="50" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#7DD3FC" letter-spacing="0.8">DIAGRAM 02A • DFD L0</text>
+  <text x="1477" y="66" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#E2E8F0">Calibo AI Academy</text>
+
+<g filter="url(#cardShadow)">
+  <rect x="595" y="390" width="410" height="260" rx="12" fill="#F5F3FF" stroke="#4B3AD6" stroke-width="2"/>
+  <path d="M 595 402 Q 595 390 607 390 L 993 390 Q 1005 390 1005 402 L 1005 414 L 595 414 Z" fill="#4B3AD6"/>
+  <text x="800.0" y="406.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">PROCESS 0</text>
+  <text x="800.0" y="506.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">Calibo AI Academy</text>
+  <text x="800.0" y="521.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">Attendance &amp; Leave</text>
+  <text x="800.0" y="536.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">Tracking System</text>
+  <text x="800.0" y="551.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150"></text>
+  <text x="800.0" y="566.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">(Flask REST APIs + MySQL 8+)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="86" y="200" width="220" height="110" rx="3" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="2.2"/>
+  <rect x="86" y="200" width="220" height="7" fill="#4B3AD6"/>
+  <text x="196.0" y="255.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#1B2150">ADMIN</text>
+  <text x="196.0" y="271.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" fill="#64748B">Academy Administrator</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="86" y="730" width="220" height="110" rx="3" fill="#FFFFFF" stroke="#0E948F" stroke-width="2.2"/>
+  <rect x="86" y="730" width="220" height="7" fill="#0E948F"/>
+  <text x="196.0" y="785.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#1B2150">TRAINER</text>
+  <text x="196.0" y="801.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" fill="#64748B">Batch Instructor</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1294" y="465" width="220" height="110" rx="3" fill="#FFFFFF" stroke="#15803D" stroke-width="2.2"/>
+  <rect x="1294" y="465" width="220" height="7" fill="#15803D"/>
+  <text x="1404.0" y="520.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#1B2150">LEARNER</text>
+  <text x="1404.0" y="536.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" fill="#64748B">Enrolled Student</text>
+</g>
+<path d="M 306.0 232.0 L 500.0 232.0 L 500.0 445.0 L 595.0 445.0" fill="none" stroke="#4B3AD6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowIndigo)"/>
+<rect x="331.9" y="209.5" width="236.3" height="45.0" rx="5" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="0.9"/>
+<text x="450.0" y="222.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#4B3AD6">Login, Batch/Trainer/Learner Setup,</text>
+<text x="450.0" y="235.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#4B3AD6">Assignments, Holidays, Policy Settings,</text>
+<text x="450.0" y="248.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#4B3AD6">Attendance Corrections, Leave Decisions</text>
+<path d="M 595.0 495.0 L 410.0 495.0 L 410.0 282.0 L 306.0 282.0" fill="none" stroke="#1B2150" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowNavy)"/>
+<rect x="324.1" y="367.0" width="167.9" height="58.0" rx="5" fill="#FFFFFF" stroke="#CBD5E9" stroke-width="0.9"/>
+<text x="408.0" y="380.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#1B2150">Academy KPIs, Trend,</text>
+<text x="408.0" y="393.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#1B2150">Audit Logs, Pending Leaves,</text>
+<text x="408.0" y="406.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#1B2150">Daily/Monthly/Batch Reports</text>
+<text x="408.0" y="419.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#1B2150">(CSV / Excel)</text>
+<path d="M 306.0 760.0 L 430.0 760.0 L 430.0 560.0 L 595.0 560.0" fill="none" stroke="#0E948F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowTeal)"/>
+<rect x="341.5" y="652.5" width="185.0" height="45.0" rx="5" fill="#FFFFFF" stroke="#99F6E4" stroke-width="0.9"/>
+<text x="434.0" y="665.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0E948F">Login, Daily Attendance Marks,</text>
+<text x="434.0" y="678.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0E948F">Edit Within Window,</text>
+<text x="434.0" y="691.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0E948F">Leave Decisions &amp; Remarks</text>
+<path d="M 595.0 610.0 L 510.0 610.0 L 510.0 812.0 L 306.0 812.0" fill="none" stroke="#1B2150" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowNavy)"/>
+<rect x="399.8" y="789.5" width="196.4" height="45.0" rx="5" fill="#FFFFFF" stroke="#CBD5E9" stroke-width="0.9"/>
+<text x="498.0" y="802.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#1B2150">Assigned Batches, Learner Lists,</text>
+<text x="498.0" y="815.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#1B2150">Leave Requests &amp; Documents,</text>
+<text x="498.0" y="828.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#1B2150">Batch Reports (CSV / Excel)</text>
+<path d="M 1294.0 498.0 L 1005.0 498.0" fill="none" stroke="#15803D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+<rect x="1043.2" y="425.5" width="213.5" height="45.0" rx="5" fill="#FFFFFF" stroke="#86EFAC" stroke-width="0.9"/>
+<text x="1150.0" y="438.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#15803D">Login, Profile Updates,</text>
+<text x="1150.0" y="451.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#15803D">Leave Application + Supporting Doc,</text>
+<text x="1150.0" y="464.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#15803D">Cancel Pending Request</text>
+<path d="M 1005.0 548.0 L 1294.0 548.0" fill="none" stroke="#1B2150" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowNavy)"/>
+<rect x="1011.9" y="577.5" width="276.2" height="45.0" rx="5" fill="#FFFFFF" stroke="#CBD5E9" stroke-width="0.9"/>
+<text x="1150.0" y="590.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#1B2150">Personal Dashboard, Attendance %,</text>
+<text x="1150.0" y="603.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#1B2150">Monthly Calendar, Leave Status &amp; Remarks,</text>
+<text x="1150.0" y="616.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#1B2150">Notifications, Individual Report (CSV / Excel)</text>
+
+  <rect x="595" y="700" width="410" height="72" rx="10" fill="#F6F8FD" stroke="#CBD5E9" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="800" y="726" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">Persistent Storage (Internal to System Boundary)</text>
+  <text x="800" y="746" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.5" fill="#64748B">MySQL 8.0+ Database (14 normalized tables)  +  uploads/ (validated PDF/JPG/PNG)</text>
+  <text x="800" y="762" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" fill="#64748B">Note: Internal data stores are expanded in Level 1 DFD (Diagram 02B).</text>
+
+
+  <!-- DFD Notation Legend -->
+  <rect x="36" y="1028" width="1528" height="46" rx="10" fill="#F6F8FD" stroke="#CBD5E9" stroke-width="1"/>
+  <rect x="64" y="1039" width="38" height="24" rx="2" fill="#FFFFFF" stroke="#1B2150" stroke-width="2"/>
+  <rect x="64" y="1039" width="38" height="5" fill="#1B2150"/>
+  <text x="112" y="1055" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#1B2150">External Entity</text>
+
+  <rect x="242" y="1038" width="44" height="26" rx="7" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="2"/>
+  <rect x="242" y="1038" width="44" height="9" rx="3" fill="#4B3AD6"/>
+  <text x="296" y="1055" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#1B2150">Process (Numbered)</text>
+
+  <rect x="448" y="1039" width="46" height="24" fill="#F0FDFA"/>
+  <rect x="448" y="1039" width="16" height="24" fill="#0E948F"/>
+  <line x1="448" y1="1039" x2="494" y2="1039" stroke="#0E948F" stroke-width="1.8"/>
+  <line x1="448" y1="1063" x2="494" y2="1063" stroke="#0E948F" stroke-width="1.8"/>
+  <line x1="448" y1="1039" x2="448" y2="1063" stroke="#0E948F" stroke-width="1.8"/>
+  <text x="504" y="1055" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#1B2150">Data Store (MySQL / Uploads)</text>
+
+  <line x1="704" y1="1051" x2="752" y2="1051" stroke="#1B2150" stroke-width="1.8" marker-end="url(#arrowNavy)"/>
+  <text x="762" y="1055" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#1B2150">Data Flow (Labeled Packet)</text>
+
+  <text x="1546" y="1055" text-anchor="end" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.5" fill="#64748B">Notation: Gane-Sarson DFD Standard</text>
+
+
+  <!-- Footer -->
+  <line x1="34" y1="1085" x2="1566" y2="1085" stroke="#CBD5E9" stroke-width="1"/>
+  <text x="36" y="1103" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" fill="#64748B">Figure 2A: DFD Level 0 (Context Diagram) — High-level boundary and external data exchanges (BRD Sections 3–6).</text>
+  <text x="1564" y="1103" text-anchor="end" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" fill="#64748B">Format: ISO A4 Landscape | Source: BRD &amp; Project Codebase</text>
+</svg>

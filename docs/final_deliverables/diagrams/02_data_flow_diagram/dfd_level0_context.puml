@@ -1,0 +1,15 @@
+@startuml DFD_Level0_Context
+left to right direction
+skinparam shadowing false
+rectangle "Admin" as Admin #EFEFFE
+rectangle "Trainer" as Trainer #E6F7F6
+rectangle "Learner" as Learner #E8F7EE
+usecase "0\nCalibo AI Academy\nAttendance & Leave\nTracking System" as P0 #F5F3FF
+
+Admin --> P0 : Batches, Users, Transfers,\nHolidays, Policies, Leave Decisions
+P0 --> Admin : KPIs, Audit Logs, Reports (CSV/XLSX)
+Trainer --> P0 : Daily Attendance, Edits,\nLeave Decisions & Remarks
+P0 --> Trainer : Assigned Batches, Leave Requests,\nBatch Reports
+Learner --> P0 : Leave Requests + Doc,\nCancel Pending, Profile
+P0 --> Learner : Calendar, Attendance %,\nStatus, Notifications, Report
+@enduml

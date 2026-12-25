@@ -1,0 +1,65 @@
+flowchart LR
+    Admin(["Actor: Admin\n(Full Academy)"])
+    Trainer(["Actor: Trainer\n(Assigned Batches)"])
+    Learner(["Actor: Learner\n(Personal Scope)"])
+
+    subgraph SYS["Calibo AI Academy – Attendance & Leave Tracking System"]
+        subgraph COM["Common & Authentication"]
+            UC01(("UC-01 Login / Logout"))
+            UC02(("UC-02 Forgot / Reset Password"))
+            UC03(("UC-03 Change Password"))
+            UC04(("UC-04 View / Update Profile"))
+            UC05(("UC-05 Notifications"))
+        end
+        subgraph ADM["Admin Management"]
+            UC06(("UC-06 Admin Dashboard"))
+            UC07(("UC-07 Manage Batches"))
+            UC08(("UC-08 Manage Trainers"))
+            UC09(("UC-09 Manage Learners"))
+            UC10(("UC-10 Assign Trainers"))
+            UC11(("UC-11 Assign / Transfer Learners"))
+            UC12(("UC-12 Manage Holidays"))
+            UC13(("UC-13 Configure Policies"))
+            UC14(("UC-14 Audit-Log Correction"))
+        end
+        subgraph ATT["Attendance & Leave Processing"]
+            UC15(("UC-15 Trainer Dashboard"))
+            UC16(("UC-16 Assigned Batches & Learners"))
+            UC17(("UC-17 Mark Daily Attendance"))
+            UC18(("UC-18 Attendance History"))
+            UC19(("UC-19 Approve / Reject Leave*"))
+            UC20(("UC-20 Sync Leave to Attendance"))
+            UC21(("UC-21 Recalculate Attendance %"))
+        end
+        subgraph LRN["Learner Self-Service"]
+            UC22(("UC-22 Learner Dashboard"))
+            UC23(("UC-23 Attendance & Calendar"))
+            UC24(("UC-24 Apply for Leave"))
+            UC25(("UC-25 Upload Document"))
+            UC26(("UC-26 Leave History & Remarks"))
+            UC27(("UC-27 Cancel Pending Leave"))
+        end
+        subgraph REP["Reports & Exports"]
+            UC28(("UC-28 Daily & Monthly Reports"))
+            UC29(("UC-29 Batch-wise Reports"))
+            UC30(("UC-30 Individual Report"))
+            UC31(("UC-31 Export CSV / Excel"))
+        end
+    end
+
+    Admin --> UC01 & UC02 & UC03 & UC04 & UC05
+    Admin --> UC06 & UC07 & UC08 & UC09 & UC10 & UC11 & UC12 & UC13 & UC14
+    Admin --> UC17 & UC19 & UC28 & UC29 & UC30
+
+    Trainer --> UC01 & UC02 & UC03 & UC04 & UC05
+    Trainer --> UC15 & UC16 & UC17 & UC18 & UC19 & UC28 & UC29 & UC30
+
+    Learner --> UC01 & UC02 & UC03 & UC04 & UC05
+    Learner --> UC22 & UC23 & UC24 & UC26 & UC27 & UC30
+
+    UC19 -.->|"«include»"| UC20
+    UC20 -.->|"«include»"| UC21
+    UC17 -.->|"«include»"| UC21
+    UC14 -.->|"«include»"| UC21
+    UC25 -.->|"«extend»"| UC24
+    UC31 -.->|"«extend»"| UC28 & UC29 & UC30

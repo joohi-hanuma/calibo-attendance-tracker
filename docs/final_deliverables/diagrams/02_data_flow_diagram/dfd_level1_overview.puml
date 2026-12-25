@@ -1,0 +1,47 @@
+@startuml DFD_Level1_Overview
+left to right direction
+skinparam shadowing false
+rectangle "Admin" as Admin
+rectangle "Trainer" as Trainer
+rectangle "Learner" as Learner
+card "1.0 Auth, Session & RBAC" as P1
+card "2.0 Master Data & Assignments" as P2
+card "3.0 Attendance & Audit" as P3
+card "4.0 Leave & Approval" as P4
+card "5.0 Notifications" as P5
+card "6.0 Reports & Exports" as P6
+database "D1: users / reset_tokens" as D1
+database "D2: batches / users / *_batches / holidays" as D2
+database "D3: attendance / audit_logs" as D3
+database "D4: leave_applications / approvals" as D4
+database "D5: notifications" as D5
+database "D6: system_settings" as D6
+folder "FS: uploads/" as FS
+
+Admin --> P1
+Trainer --> P1
+Learner --> P1
+P1 <--> D1
+Admin --> P2
+P2 <--> D2
+P2 --> D6
+Trainer --> P3
+Admin --> P3
+P3 <--> D3
+Learner --> P4
+Trainer --> P4
+Admin --> P4
+P4 <--> D4
+P4 --> FS
+P4 --> P3 : Approved leave sync
+P2 --> P5
+P4 --> P5
+P5 --> D5
+D2 --> P6
+D3 --> P6
+D4 --> P6
+D6 --> P6
+P6 --> Admin
+P6 --> Trainer
+P6 --> Learner
+@enduml

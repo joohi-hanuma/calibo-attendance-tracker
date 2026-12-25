@@ -1,0 +1,34 @@
+@startuml DFD_Level2_Attendance
+left to right direction
+skinparam shadowing false
+rectangle "Trainer" as Trainer
+rectangle "Admin" as Admin
+rectangle "Learner" as Learner
+card "3.1 Verify Role, Batch & Scope" as P31
+card "3.2 Load Active Learners & Locks" as P32
+card "3.3 Validate Status, Window & Rules" as P33
+card "3.4 Save Attendance (Upsert)" as P34
+card "3.5 Write Audit Log" as P35
+card "3.6 Calculate Attendance %" as P36
+database "D2: batches / *_batches / holidays" as D2
+database "D3a: attendance" as D3a
+database "D3b: attendance_audit_logs" as D3b
+database "D4: leave_applications" as D4
+database "D6: system_settings" as D6
+
+Trainer --> P31
+Admin --> P31
+P31 --> P32
+P32 --> P33
+P33 --> P34
+D2 --> P31
+D2 --> P32
+D4 --> P32
+D6 --> P33
+D6 --> P36
+P34 <--> D3a
+P34 --> P35
+P35 --> D3b
+D3a --> P36
+P36 --> Learner
+@enduml

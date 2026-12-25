@@ -1,0 +1,28 @@
+flowchart LR
+    Learner["Learner"]
+    Trainer["Trainer"]
+    Admin["Admin"]
+
+    P41["4.1 Validate Dates, Policy & Overlap"]
+    P42["4.2 Validate & Store Document"]
+    P43["4.3 Create Pending Leave & Alert"]
+    P44["4.4 Verify Authority & Scope"]
+    P45["4.5 Record Decision"]
+    P46["4.6 Sync Approved Leave to Attendance"]
+
+    D2[("D2: learner_batches / holidays")]
+    D3[("D3: attendance / audit_logs")]
+    D4a[("D4a: leave_applications")]
+    D4b[("D4b: leave_approvals")]
+    D5[("D5: notifications")]
+    D6[("D6: system_settings")]
+    FS[("FS: uploads/")]
+
+    Learner --> P41 --> P42 --> P43 --> D4a
+    D2 --> P41
+    D6 --> P41 & P44
+    P42 --> FS
+    P43 --> D5
+    Trainer & Admin --> P44 --> P45 --> P46 --> D3
+    Learner -.->|"Cancel Pending"| P45
+    P45 --> D4b & D5

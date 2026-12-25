@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+  <defs>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1B2150" flood-opacity="0.08"/>
+    </filter>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#141942"/>
+      <stop offset="65%" stop-color="#212867"/>
+      <stop offset="100%" stop-color="#3E32A8"/>
+    </linearGradient>
+    <linearGradient id="cOuter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <!-- Standard filled arrow -->
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1B2150"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#4B3AD6"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0E948F"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrowOpen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#4B3AD6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrowOpenTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#0E948F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Crisp white A4 background & outer border -->
+  <rect x="0" y="0" width="1600" height="1131" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="1568" height="1099" rx="12" fill="#FFFFFF" stroke="#CBD5E9" stroke-width="1.6"/>
+
+  <!-- Top Academic Banner -->
+  <rect x="16" y="16" width="1568" height="74" rx="12" fill="url(#headGrad)"/>
+  <rect x="16" y="72" width="1568" height="18" fill="url(#headGrad)"/>
+
+  <!-- Calibo Mini Logo Emblem -->
+  <g transform="translate(36, 31)">
+    <path d="M30 8A14 14 0 1 0 30 34" stroke="url(#cOuter)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+    <path d="M26 13A8.5 8.5 0 1 0 26 29" stroke="#C4B5FD" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+    <circle cx="31" cy="21" r="2.3" fill="#2DD4BF"/>
+  </g>
+  <text x="82" y="48" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" letter-spacing="-0.3">UML Use Case Diagram</text>
+  <text x="82" y="70" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="13" font-weight="500" fill="#CFD9FA">Calibo AI Academy – Attendance and Leave Tracking System | Roles, Permissions &amp; UML Relationships</text>
+
+  <!-- Right Document Badge -->
+  <rect x="1390" y="31" width="174" height="44" rx="8" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+  <text x="1477" y="50" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#7DD3FC" letter-spacing="0.8">DIAGRAM 01 • UML</text>
+  <text x="1477" y="66" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#E2E8F0">Calibo AI Academy</text>
+
+
+  <!-- System Boundary -->
+  <rect x="210" y="108" width="1180" height="910" rx="16" fill="#F6F8FD" stroke="#1B2150" stroke-width="2.2"/>
+  <rect x="210" y="108" width="1180" height="34" rx="16" fill="#1B2150"/>
+  <rect x="210" y="126" width="1180" height="16" fill="#1B2150"/>
+  <text x="800.0" y="130" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">&laquo;system&raquo;  Calibo AI Academy – Attendance &amp; Leave Tracking System</text>
+
+
+  <rect x="240" y="160" width="1120" height="106" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <text x="254" y="180" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#94A3B8" letter-spacing="0.3">Common &amp; Authentication</text>
+
+  <rect x="240" y="282" width="360" height="560" rx="12" fill="#F5F3FF" stroke="#4B3AD6" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <text x="254" y="302" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#4B3AD6" letter-spacing="0.3">Admin Academy Management</text>
+
+  <rect x="618" y="282" width="364" height="560" rx="12" fill="#EFFCFB" stroke="#0E948F" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <text x="632" y="302" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#0E948F" letter-spacing="0.3">Attendance &amp; Leave Processing</text>
+
+  <rect x="1000" y="282" width="360" height="560" rx="12" fill="#F0FDF4" stroke="#15803D" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <text x="1014" y="302" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#15803D" letter-spacing="0.3">Learner Self-Service &amp; Leave</text>
+
+  <rect x="240" y="858" width="1120" height="142" rx="12" fill="#FFFFFF" stroke="#1B2150" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <text x="254" y="878" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#1B2150" letter-spacing="0.3">Reporting &amp; Analytics Subsystem (Role-Scoped)</text>
+
+  <g filter="url(#cardShadow)">
+    <rect x="48" y="291" width="112" height="128" rx="14" fill="#EFEFFE" stroke="#4B3AD6" stroke-width="1.8"/>
+    <circle cx="104" cy="319" r="14" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="2.4"/>
+    <line x1="104" y1="333" x2="104" y2="365" stroke="#4B3AD6" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="84" y1="347" x2="124" y2="347" stroke="#4B3AD6" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="104" y1="365" x2="88" y2="385" stroke="#4B3AD6" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="104" y1="365" x2="120" y2="385" stroke="#4B3AD6" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="104" y="403" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#1B2150">Admin</text>
+    <text x="104" y="415" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#4B3AD6">Full Academy Scope</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="48" y="656" width="112" height="128" rx="14" fill="#E6F7F6" stroke="#0E948F" stroke-width="1.8"/>
+    <circle cx="104" cy="684" r="14" fill="#FFFFFF" stroke="#0E948F" stroke-width="2.4"/>
+    <line x1="104" y1="698" x2="104" y2="730" stroke="#0E948F" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="84" y1="712" x2="124" y2="712" stroke="#0E948F" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="104" y1="730" x2="88" y2="750" stroke="#0E948F" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="104" y1="730" x2="120" y2="750" stroke="#0E948F" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="104" y="768" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#1B2150">Trainer</text>
+    <text x="104" y="780" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#0E948F">Assigned Batches Only</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="1440" y="481" width="112" height="128" rx="14" fill="#E8F7EE" stroke="#15803D" stroke-width="1.8"/>
+    <circle cx="1496" cy="509" r="14" fill="#FFFFFF" stroke="#15803D" stroke-width="2.4"/>
+    <line x1="1496" y1="523" x2="1496" y2="555" stroke="#15803D" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="1476" y1="537" x2="1516" y2="537" stroke="#15803D" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="1496" y1="555" x2="1480" y2="575" stroke="#15803D" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="1496" y1="555" x2="1512" y2="575" stroke="#15803D" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="1496" y="593" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#1B2150">Learner</text>
+    <text x="1496" y="605" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#15803D">Personal Scope Only</text>
+  </g>
+<line x1="160.0" y1="345.0" x2="192.0" y2="345.0" stroke="#4B3AD6" stroke-width="1.9" stroke-opacity="1"/>
+<path d="M 192.0 222.0 L 192.0 932.0 L 270.0 932.0" fill="none" stroke="#4B3AD6" stroke-width="1.6" stroke-opacity="0.78" stroke-linejoin="round"/>
+<path d="M 192.0 222.0 L 256.0 222.0" fill="none" stroke="#1B2150" stroke-width="1.3" stroke-opacity="0.65" stroke-linejoin="round"/>
+<line x1="192.0" y1="336.0" x2="282.0" y2="336.0" stroke="#4B3AD6" stroke-width="1.3" stroke-opacity="0.78"/>
+<line x1="192.0" y1="396.0" x2="282.0" y2="396.0" stroke="#4B3AD6" stroke-width="1.3" stroke-opacity="0.78"/>
+<line x1="192.0" y1="456.0" x2="282.0" y2="456.0" stroke="#4B3AD6" stroke-width="1.3" stroke-opacity="0.78"/>
+<line x1="192.0" y1="516.0" x2="282.0" y2="516.0" stroke="#4B3AD6" stroke-width="1.3" stroke-opacity="0.78"/>
+<line x1="192.0" y1="576.0" x2="274.0" y2="576.0" stroke="#4B3AD6" stroke-width="1.3" stroke-opacity="0.78"/>
+<line x1="192.0" y1="636.0" x2="268.0" y2="636.0" stroke="#4B3AD6" stroke-width="1.3" stroke-opacity="0.78"/>
+<line x1="192.0" y1="698.0" x2="274.0" y2="698.0" stroke="#4B3AD6" stroke-width="1.3" stroke-opacity="0.78"/>
+<line x1="192.0" y1="758.0" x2="274.0" y2="758.0" stroke="#4B3AD6" stroke-width="1.3" stroke-opacity="0.78"/>
+<line x1="192.0" y1="814.0" x2="270.0" y2="814.0" stroke="#4B3AD6" stroke-width="1.3" stroke-opacity="0.78"/>
+<path d="M 192.0 850.0 L 608.0 850.0 L 608.0 650.0 L 650.0 650.0" fill="none" stroke="#4B3AD6" stroke-width="1.25" stroke-opacity="0.65" stroke-linejoin="round"/>
+<path d="M 608.0 850.0 L 608.0 492.0 L 656.0 492.0" fill="none" stroke="#4B3AD6" stroke-width="1.15" stroke-opacity="0.55" stroke-linejoin="round"/>
+<path d="M 192.0 932.0 L 192.0 984.0 L 960.0 984.0 L 960.0 962.0" fill="none" stroke="#4B3AD6" stroke-width="1.15" stroke-opacity="0.55" stroke-linejoin="round"/>
+<line x1="676.0" y1="984.0" x2="676.0" y2="962.0" stroke="#4B3AD6" stroke-width="1.15" stroke-opacity="0.55"/>
+<line x1="160.0" y1="710.0" x2="178.0" y2="710.0" stroke="#0E948F" stroke-width="1.9" stroke-opacity="1"/>
+<path d="M 178.0 222.0 L 178.0 954.0 L 270.0 954.0" fill="none" stroke="#0E948F" stroke-width="1.5" stroke-opacity="0.75" stroke-linejoin="round"/>
+<path d="M 178.0 842.0 L 600.0 842.0 L 600.0 344.0 L 662.0 344.0" fill="none" stroke="#0E948F" stroke-width="1.35" stroke-opacity="0.75" stroke-linejoin="round"/>
+<line x1="600.0" y1="412.0" x2="648.0" y2="412.0" stroke="#0E948F" stroke-width="1.35" stroke-opacity="0.75"/>
+<line x1="600.0" y1="492.0" x2="656.0" y2="492.0" stroke="#0E948F" stroke-width="1.35" stroke-opacity="0.75"/>
+<line x1="600.0" y1="572.0" x2="658.0" y2="572.0" stroke="#0E948F" stroke-width="1.35" stroke-opacity="0.75"/>
+<line x1="600.0" y1="650.0" x2="650.0" y2="650.0" stroke="#0E948F" stroke-width="1.35" stroke-opacity="0.75"/>
+<path d="M 178.0 954.0 L 178.0 976.0 L 676.0 976.0 L 676.0 962.0" fill="none" stroke="#0E948F" stroke-width="1.2" stroke-opacity="0.65" stroke-linejoin="round"/>
+<path d="M 676.0 976.0 L 960.0 976.0 L 960.0 962.0" fill="none" stroke="#0E948F" stroke-width="1.1" stroke-opacity="0.55" stroke-linejoin="round"/>
+<line x1="1440.0" y1="535.0" x2="1408.0" y2="535.0" stroke="#15803D" stroke-width="1.9" stroke-opacity="1"/>
+<path d="M 1408.0 222.0 L 1408.0 932.0 L 1336.0 932.0" fill="none" stroke="#15803D" stroke-width="1.55" stroke-opacity="0.75" stroke-linejoin="round"/>
+<path d="M 1408.0 222.0 L 1334.0 222.0" fill="none" stroke="#1B2150" stroke-width="1.25" stroke-opacity="0.65" stroke-linejoin="round"/>
+<line x1="1408.0" y1="348.0" x2="1320.0" y2="348.0" stroke="#15803D" stroke-width="1.35" stroke-opacity="0.78"/>
+<line x1="1408.0" y1="422.0" x2="1326.0" y2="422.0" stroke="#15803D" stroke-width="1.35" stroke-opacity="0.78"/>
+<line x1="1408.0" y1="504.0" x2="1324.0" y2="504.0" stroke="#15803D" stroke-width="1.35" stroke-opacity="0.78"/>
+<line x1="1408.0" y1="668.0" x2="1322.0" y2="668.0" stroke="#15803D" stroke-width="1.35" stroke-opacity="0.78"/>
+<line x1="1408.0" y1="750.0" x2="1320.0" y2="750.0" stroke="#15803D" stroke-width="1.35" stroke-opacity="0.78"/>
+<path d="M 1408.0 932.0 L 1408.0 984.0 L 984.0 984.0 L 984.0 962.0" fill="none" stroke="#15803D" stroke-width="1.25" stroke-opacity="0.65" stroke-linejoin="round"/>
+<path d="M 800.0 678.0 L 800.0 704.0" fill="none" stroke="#4B3AD6" stroke-width="1.5" stroke-opacity="0.95" stroke-dasharray="5 4" marker-end="url(#arrowOpen)" stroke-linejoin="round"/>
+<path d="M 800.0 756.0 L 800.0 779.0" fill="none" stroke="#4B3AD6" stroke-width="1.5" stroke-opacity="0.95" stroke-dasharray="5 4" marker-end="url(#arrowOpen)" stroke-linejoin="round"/>
+<path d="M 570.0 814.0 L 652.0 814.0" fill="none" stroke="#4B3AD6" stroke-width="1.4" stroke-opacity="0.9" stroke-dasharray="5 4" marker-end="url(#arrowOpen)" stroke-linejoin="round"/>
+<path d="M 944.0 492.0 L 974.0 492.0 L 974.0 804.0 L 948.0 804.0" fill="none" stroke="#4B3AD6" stroke-width="1.4" stroke-opacity="0.9" stroke-dasharray="5 4" marker-end="url(#arrowOpen)" stroke-linejoin="round"/>
+<path d="M 1180.0 560.0 L 1180.0 530.0" fill="none" stroke="#0E948F" stroke-width="1.5" stroke-opacity="0.95" stroke-dasharray="5 4" marker-end="url(#arrowOpenTeal)" stroke-linejoin="round"/>
+<path d="M 1120.0 932.0 L 1082.0 932.0" fill="none" stroke="#0E948F" stroke-width="1.5" stroke-opacity="0.95" stroke-dasharray="5 4" marker-end="url(#arrowOpenTeal)" stroke-linejoin="round"/>
+<path d="M 1120.0 932.0 L 1120.0 884.0 L 392.0 884.0 L 392.0 902.0" fill="none" stroke="#0E948F" stroke-width="1.2" stroke-opacity="0.75" stroke-dasharray="5 4" marker-end="url(#arrowOpenTeal)" stroke-linejoin="round"/>
+<path d="M 676.0 884.0 L 676.0 902.0" fill="none" stroke="#0E948F" stroke-width="1.2" stroke-opacity="0.75" stroke-dasharray="5 4" marker-end="url(#arrowOpenTeal)" stroke-linejoin="round"/>
+<g filter="url(#cardShadow)">
+  <ellipse cx="348" cy="222" rx="92" ry="28" fill="#FFFFFF" stroke="#1B2150" stroke-width="1.5"/>
+  <text x="348" y="216" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#1B2150">UC-01</text>
+  <text x="348" y="229" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">Login / Logout</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="565" cy="222" rx="102" ry="28" fill="#FFFFFF" stroke="#1B2150" stroke-width="1.5"/>
+  <text x="565" y="212" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#1B2150">UC-02</text>
+  <text x="565" y="225" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Forgot / Reset</text>
+  <text x="565" y="237" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Password</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="795" cy="222" rx="94" ry="28" fill="#FFFFFF" stroke="#1B2150" stroke-width="1.5"/>
+  <text x="795" y="216" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#1B2150">UC-03</text>
+  <text x="795" y="229" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">Change Password</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="1012" cy="222" rx="96" ry="28" fill="#FFFFFF" stroke="#1B2150" stroke-width="1.5"/>
+  <text x="1012" y="212" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#1B2150">UC-04</text>
+  <text x="1012" y="225" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">View / Update</text>
+  <text x="1012" y="237" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Profile</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="1236" cy="222" rx="98" ry="28" fill="#FFFFFF" stroke="#1B2150" stroke-width="1.5"/>
+  <text x="1236" y="212" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#1B2150">UC-05</text>
+  <text x="1236" y="225" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">View &amp; Read</text>
+  <text x="1236" y="237" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Notifications</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="420" cy="336" rx="138" ry="25" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="1.5"/>
+  <text x="420" y="330" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#4B3AD6">UC-06</text>
+  <text x="420" y="343" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">View Admin Dashboard</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="420" cy="396" rx="138" ry="25" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="1.5"/>
+  <text x="420" y="390" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#4B3AD6">UC-07</text>
+  <text x="420" y="403" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">Manage Batches (CRUD)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="420" cy="456" rx="138" ry="25" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="1.5"/>
+  <text x="420" y="450" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#4B3AD6">UC-08</text>
+  <text x="420" y="463" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">Manage Trainers</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="420" cy="516" rx="138" ry="25" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="1.5"/>
+  <text x="420" y="510" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#4B3AD6">UC-09</text>
+  <text x="420" y="523" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">Manage Learners</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="420" cy="576" rx="146" ry="25" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="1.5"/>
+  <text x="420" y="570" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#4B3AD6">UC-10</text>
+  <text x="420" y="583" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">Assign Trainers to Batches</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="420" cy="636" rx="152" ry="26" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="1.5"/>
+  <text x="420" y="626" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#4B3AD6">UC-11</text>
+  <text x="420" y="639" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Assign / Transfer Learners</text>
+  <text x="420" y="651" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">(Preserve History)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="420" cy="698" rx="146" ry="25" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="1.5"/>
+  <text x="420" y="692" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#4B3AD6">UC-12</text>
+  <text x="420" y="705" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">Manage Holidays / Off Days</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="420" cy="758" rx="146" ry="25" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="1.5"/>
+  <text x="420" y="752" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#4B3AD6">UC-13</text>
+  <text x="420" y="765" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">Configure Academy Policies</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="420" cy="814" rx="150" ry="24" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="1.5"/>
+  <text x="420" y="808" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#4B3AD6">UC-14</text>
+  <text x="420" y="821" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">Audit-Log Correction</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="800" cy="344" rx="138" ry="25" fill="#FFFFFF" stroke="#0E948F" stroke-width="1.5"/>
+  <text x="800" y="338" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#0E948F">UC-15</text>
+  <text x="800" y="351" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">View Trainer Dashboard</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="800" cy="412" rx="152" ry="26" fill="#FFFFFF" stroke="#0E948F" stroke-width="1.5"/>
+  <text x="800" y="402" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#0E948F">UC-16</text>
+  <text x="800" y="415" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">View Assigned Batches &amp;</text>
+  <text x="800" y="427" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Learner Lists</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="800" cy="492" rx="144" ry="26" fill="#FFFFFF" stroke="#0E948F" stroke-width="1.5"/>
+  <text x="800" y="482" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#0E948F">UC-17</text>
+  <text x="800" y="495" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Mark Daily Attendance</text>
+  <text x="800" y="507" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">(Edit in Window)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="800" cy="572" rx="142" ry="25" fill="#FFFFFF" stroke="#0E948F" stroke-width="1.5"/>
+  <text x="800" y="566" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#0E948F">UC-18</text>
+  <text x="800" y="579" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">View Attendance History</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="800" cy="650" rx="150" ry="28" fill="#FFFFFF" stroke="#0E948F" stroke-width="1.5"/>
+  <text x="800" y="640" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#0E948F">UC-19</text>
+  <text x="800" y="653" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Approve / Reject Leave</text>
+  <text x="800" y="665" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">(+ Remarks)*</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="800" cy="730" rx="148" ry="26" fill="#FFFFFF" stroke="#1B2150" stroke-width="1.5"/>
+  <text x="800" y="720" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#4B3AD6">UC-20</text>
+  <text x="800" y="733" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Sync Approved Leave</text>
+  <text x="800" y="745" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">to Attendance (on_leave)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="800" cy="804" rx="148" ry="25" fill="#FFFFFF" stroke="#1B2150" stroke-width="1.5"/>
+  <text x="800" y="798" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#4B3AD6">UC-21</text>
+  <text x="800" y="811" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">Recalculate Attendance %</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="1180" cy="348" rx="140" ry="25" fill="#FFFFFF" stroke="#15803D" stroke-width="1.5"/>
+  <text x="1180" y="342" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#15803D">UC-22</text>
+  <text x="1180" y="355" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">View Learner Dashboard</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="1180" cy="422" rx="146" ry="26" fill="#FFFFFF" stroke="#15803D" stroke-width="1.5"/>
+  <text x="1180" y="412" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#15803D">UC-23</text>
+  <text x="1180" y="425" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">View Personal Attendance</text>
+  <text x="1180" y="437" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">&amp; Monthly Calendar</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="1180" cy="504" rx="144" ry="26" fill="#FFFFFF" stroke="#15803D" stroke-width="1.5"/>
+  <text x="1180" y="494" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#15803D">UC-24</text>
+  <text x="1180" y="507" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Apply for Leave</text>
+  <text x="1180" y="519" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">(Full / Half Day)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="1180" cy="586" rx="142" ry="26" fill="#FFFFFF" stroke="#15803D" stroke-width="1.5"/>
+  <text x="1180" y="576" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#15803D">UC-25</text>
+  <text x="1180" y="589" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Upload Supporting</text>
+  <text x="1180" y="601" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Document (PDF/IMG)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="1180" cy="668" rx="142" ry="26" fill="#FFFFFF" stroke="#15803D" stroke-width="1.5"/>
+  <text x="1180" y="658" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#15803D">UC-26</text>
+  <text x="1180" y="671" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">View Leave History,</text>
+  <text x="1180" y="683" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Status &amp; Remarks</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="1180" cy="750" rx="140" ry="25" fill="#FFFFFF" stroke="#15803D" stroke-width="1.5"/>
+  <text x="1180" y="744" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#15803D">UC-27</text>
+  <text x="1180" y="757" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1B2150">Cancel Pending Leave</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="392" cy="932" rx="122" ry="30" fill="#FFFFFF" stroke="#1B2150" stroke-width="1.5"/>
+  <text x="392" y="922" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#1B2150">UC-28</text>
+  <text x="392" y="935" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Daily &amp; Monthly</text>
+  <text x="392" y="947" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Attendance Reports</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="676" cy="932" rx="124" ry="30" fill="#FFFFFF" stroke="#1B2150" stroke-width="1.5"/>
+  <text x="676" y="922" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#1B2150">UC-29</text>
+  <text x="676" y="935" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Batch-wise</text>
+  <text x="676" y="947" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Attendance Reports</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="960" cy="932" rx="122" ry="30" fill="#FFFFFF" stroke="#1B2150" stroke-width="1.5"/>
+  <text x="960" y="922" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#1B2150">UC-30</text>
+  <text x="960" y="935" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Individual Learner</text>
+  <text x="960" y="947" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Attendance Report</text>
+</g>
+<g filter="url(#cardShadow)">
+  <ellipse cx="1228" cy="932" rx="108" ry="30" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="1.5"/>
+  <text x="1228" y="922" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="800" fill="#4B3AD6">UC-31</text>
+  <text x="1228" y="935" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Export Report</text>
+  <text x="1228" y="947" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">(CSV / Excel)</text>
+</g>
+<rect x="823.4" y="681.9" width="61.2" height="18.2" rx="5" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="0.9"/>
+<text x="854.0" y="694.1" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="700" fill="#4B3AD6">«include»</text>
+<rect x="823.4" y="758.9" width="61.2" height="18.2" rx="5" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="0.9"/>
+<text x="854.0" y="771.1" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="700" fill="#4B3AD6">«include»</text>
+<rect x="580.4" y="791.1" width="59.1" height="17.8" rx="5" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="0.9"/>
+<text x="610.0" y="802.9" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="700" fill="#4B3AD6">«include»</text>
+<rect x="917.5" y="747.3" width="57.1" height="17.4" rx="5" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="0.9"/>
+<text x="946.0" y="758.7" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="700" fill="#4B3AD6">«include»</text>
+<rect x="1207.0" y="536.9" width="56.0" height="18.2" rx="5" fill="#E6F7F6" stroke="#99F6E4" stroke-width="0.9"/>
+<text x="1235.0" y="549.1" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="700" fill="#0E948F">«extend»</text>
+<rect x="1072.9" y="901.1" width="54.1" height="17.8" rx="5" fill="#E6F7F6" stroke="#99F6E4" stroke-width="0.9"/>
+<text x="1100.0" y="912.9" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="700" fill="#0E948F">«extend»</text>
+<rect x="633.6" y="875.0" width="244.8" height="18.0" rx="5" fill="#E6F7F6" stroke="#99F6E4" stroke-width="0.9"/>
+<text x="756.0" y="887.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="9" font-weight="700" fill="#0E948F">«extend» (CSV / Excel Export for All Reports)</text>
+<rect x="606.2" y="170.8" width="517.6" height="18.5" rx="5" fill="#EEF2FF" stroke="#CBD5E9" stroke-width="0.9"/>
+<text x="865.0" y="183.2" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="500" fill="#1B2150">All 3 Actors (Admin, Trainer, Learner) access UC-01 to UC-05 via authenticated session / RBAC</text>
+
+  <!-- Legend Bar -->
+  <rect x="210" y="1030" width="1180" height="44" rx="10" fill="#F6F8FD" stroke="#CBD5E9" stroke-width="1"/>
+  <line x1="230" y1="1052" x2="262" y2="1052" stroke="#4B3AD6" stroke-width="2"/>
+  <text x="270" y="1056" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.5" fill="#1B2150" font-weight="600">Actor Association (Admin)</text>
+  <line x1="430" y1="1052" x2="462" y2="1052" stroke="#0E948F" stroke-width="2"/>
+  <text x="470" y="1056" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.5" fill="#1B2150" font-weight="600">Trainer (Assigned Batches)</text>
+  <line x1="636" y1="1052" x2="668" y2="1052" stroke="#15803D" stroke-width="2"/>
+  <text x="676" y="1056" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.5" fill="#1B2150" font-weight="600">Learner (Personal)</text>
+  <line x1="796" y1="1052" x2="830" y2="1052" stroke="#4B3AD6" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrowOpen)"/>
+  <text x="838" y="1056" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.5" fill="#1B2150" font-weight="600">&laquo;include&raquo; Mandatory</text>
+  <line x1="964" y1="1052" x2="998" y2="1052" stroke="#0E948F" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrowOpenTeal)"/>
+  <text x="1006" y="1056" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.5" fill="#1B2150" font-weight="600">&laquo;extend&raquo; Optional</text>
+  <text x="1126" y="1056" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" fill="#64748B">*Trainer approval requires policy = both</text>
+
+
+  <!-- Footer -->
+  <line x1="34" y1="1085" x2="1566" y2="1085" stroke="#CBD5E9" stroke-width="1"/>
+  <text x="36" y="1103" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" fill="#64748B">Figure 1: UML Use Case Diagram — Actors, System Boundary, Functional Scope &amp; Permission Boundaries (BRD Sections 3–7, 10–12).</text>
+  <text x="1564" y="1103" text-anchor="end" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" fill="#64748B">Format: ISO A4 Landscape | Source: BRD &amp; Project Codebase</text>
+</svg>

@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+  <defs>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1B2150" flood-opacity="0.08"/>
+    </filter>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#141942"/>
+      <stop offset="65%" stop-color="#212867"/>
+      <stop offset="100%" stop-color="#3E32A8"/>
+    </linearGradient>
+    <linearGradient id="cOuter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <!-- Standard filled arrow -->
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1B2150"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#4B3AD6"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0E948F"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrowOpen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#4B3AD6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrowOpenTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#0E948F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Crisp white A4 background & outer border -->
+  <rect x="0" y="0" width="1600" height="1131" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="1568" height="1099" rx="12" fill="#FFFFFF" stroke="#CBD5E9" stroke-width="1.6"/>
+
+  <!-- Top Academic Banner -->
+  <rect x="16" y="16" width="1568" height="74" rx="12" fill="url(#headGrad)"/>
+  <rect x="16" y="72" width="1568" height="18" fill="url(#headGrad)"/>
+
+  <!-- Calibo Mini Logo Emblem -->
+  <g transform="translate(36, 31)">
+    <path d="M30 8A14 14 0 1 0 30 34" stroke="url(#cOuter)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+    <path d="M26 13A8.5 8.5 0 1 0 26 29" stroke="#C4B5FD" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+    <circle cx="31" cy="21" r="2.3" fill="#2DD4BF"/>
+  </g>
+  <text x="82" y="48" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" letter-spacing="-0.3">Data Flow Diagram — Level 2 (Leave Management)</text>
+  <text x="82" y="70" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="13" font-weight="500" fill="#CFD9FA">Detailed Decomposition of Process 4.0 | Application, Overlap Check, Document Validation, Approval &amp; Auto-Sync</text>
+
+  <!-- Right Document Badge -->
+  <rect x="1390" y="31" width="174" height="44" rx="8" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+  <text x="1477" y="50" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#7DD3FC" letter-spacing="0.8">DIAGRAM 02D • DFD L2</text>
+  <text x="1477" y="66" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#E2E8F0">Calibo AI Academy</text>
+
+<g filter="url(#cardShadow)">
+  <rect x="42" y="210" width="152" height="86" rx="3" fill="#FFFFFF" stroke="#15803D" stroke-width="2.2"/>
+  <rect x="42" y="210" width="152" height="7" fill="#15803D"/>
+  <text x="118.0" y="253.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#1B2150">LEARNER</text>
+  <text x="118.0" y="269.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" fill="#64748B">Submit / Cancel</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="42" y="570" width="152" height="86" rx="3" fill="#FFFFFF" stroke="#0E948F" stroke-width="2.2"/>
+  <rect x="42" y="570" width="152" height="7" fill="#0E948F"/>
+  <text x="118.0" y="613.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#1B2150">TRAINER</text>
+  <text x="118.0" y="629.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" fill="#64748B">Review (if enabled)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="42" y="740" width="152" height="86" rx="3" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="2.2"/>
+  <rect x="42" y="740" width="152" height="7" fill="#4B3AD6"/>
+  <text x="118.0" y="783.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="800" fill="#1B2150">ADMIN</text>
+  <text x="118.0" y="799.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" fill="#64748B">Always Authorized</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="285" y="185" width="225" height="110" rx="12" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+  <path d="M 285 197 Q 285 185 297 185 L 498 185 Q 510 185 510 197 L 510 209 L 285 209 Z" fill="#15803D"/>
+  <text x="397.5" y="201.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">4.1</text>
+  <text x="397.5" y="248.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">Validate Dates, Past-Date</text>
+  <text x="397.5" y="263.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">Policy &amp; Leave Overlap</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="600" y="185" width="225" height="110" rx="12" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+  <path d="M 600 197 Q 600 185 612 185 L 813 185 Q 825 185 825 197 L 825 209 L 600 209 Z" fill="#475569"/>
+  <text x="712.5" y="201.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">4.2</text>
+  <text x="712.5" y="248.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">Validate &amp; Save Document</text>
+  <text x="712.5" y="263.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">(Ext + Magic Bytes, 5 MB)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="915" y="185" width="230" height="110" rx="12" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+  <path d="M 915 197 Q 915 185 927 185 L 1133 185 Q 1145 185 1145 197 L 1145 209 L 915 209 Z" fill="#15803D"/>
+  <text x="1030.0" y="201.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">4.3</text>
+  <text x="1030.0" y="248.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">Create Pending Leave</text>
+  <text x="1030.0" y="263.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">Application &amp; Alert</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="285" y="560" width="225" height="114" rx="12" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="2"/>
+  <path d="M 285 572 Q 285 560 297 560 L 498 560 Q 510 560 510 572 L 510 584 L 285 584 Z" fill="#4B3AD6"/>
+  <text x="397.5" y="576.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">4.4</text>
+  <text x="397.5" y="625.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">Verify Reviewer Authority,</text>
+  <text x="397.5" y="640.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">Scope &amp; Pending State</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="600" y="560" width="225" height="114" rx="12" fill="#FFFFFF" stroke="#0E948F" stroke-width="2"/>
+  <path d="M 600 572 Q 600 560 612 560 L 813 560 Q 825 560 825 572 L 825 584 L 600 584 Z" fill="#0E948F"/>
+  <text x="712.5" y="576.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">4.5</text>
+  <text x="712.5" y="625.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">Record Decision</text>
+  <text x="712.5" y="640.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">(Approve / Reject / Cancel)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="915" y="560" width="230" height="114" rx="12" fill="#FFFFFF" stroke="#1B2150" stroke-width="2"/>
+  <path d="M 915 572 Q 915 560 927 560 L 1133 560 Q 1145 560 1145 572 L 1145 584 L 915 584 Z" fill="#1B2150"/>
+  <text x="1030.0" y="576.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">4.6</text>
+  <text x="1030.0" y="625.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">Sync Approved Leave</text>
+  <text x="1030.0" y="640.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1B2150">to Attendance (on_leave)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1265" y="140" width="290" height="62" fill="#F0FDFA" stroke="none"/>
+  <rect x="1265" y="140" width="40" height="62" fill="#64748B"/>
+  <line x1="1265" y1="140" x2="1555" y2="140" stroke="#64748B" stroke-width="2"/>
+  <line x1="1265" y1="202" x2="1555" y2="202" stroke="#64748B" stroke-width="2"/>
+  <line x1="1265" y1="140" x2="1265" y2="202" stroke="#64748B" stroke-width="2"/>
+  <text x="1285.0" y="175.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">FS</text>
+  <text x="1315" y="168.5" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">uploads/ Directory</text>
+  <text x="1315" y="181.5" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">(UUID filenames)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1265" y="250" width="290" height="62" fill="#F0FDFA" stroke="none"/>
+  <rect x="1265" y="250" width="40" height="62" fill="#15803D"/>
+  <line x1="1265" y1="250" x2="1555" y2="250" stroke="#15803D" stroke-width="2"/>
+  <line x1="1265" y1="312" x2="1555" y2="312" stroke="#15803D" stroke-width="2"/>
+  <line x1="1265" y1="250" x2="1265" y2="312" stroke="#15803D" stroke-width="2"/>
+  <text x="1285.0" y="285.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">D4a</text>
+  <text x="1315" y="278.5" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">leave_applications</text>
+  <text x="1315" y="291.5" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">(status, dates, doc metadata)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1265" y="368" width="290" height="62" fill="#F0FDFA" stroke="none"/>
+  <rect x="1265" y="368" width="40" height="62" fill="#1B2150"/>
+  <line x1="1265" y1="368" x2="1555" y2="368" stroke="#1B2150" stroke-width="2"/>
+  <line x1="1265" y1="430" x2="1555" y2="430" stroke="#1B2150" stroke-width="2"/>
+  <line x1="1265" y1="368" x2="1265" y2="430" stroke="#1B2150" stroke-width="2"/>
+  <text x="1285.0" y="403.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">D6</text>
+  <text x="1315" y="390.0" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">system_settings</text>
+  <text x="1315" y="403.0" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">(leave_approval_authority,</text>
+  <text x="1315" y="416.0" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">allow_past_date_leave)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1265" y="486" width="290" height="62" fill="#F0FDFA" stroke="none"/>
+  <rect x="1265" y="486" width="40" height="62" fill="#0E948F"/>
+  <line x1="1265" y1="486" x2="1555" y2="486" stroke="#0E948F" stroke-width="2"/>
+  <line x1="1265" y1="548" x2="1555" y2="548" stroke="#0E948F" stroke-width="2"/>
+  <line x1="1265" y1="486" x2="1265" y2="548" stroke="#0E948F" stroke-width="2"/>
+  <text x="1285.0" y="521.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">D4b</text>
+  <text x="1315" y="514.5" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">leave_approvals</text>
+  <text x="1315" y="527.5" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">(immutable decision trail)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1265" y="604" width="290" height="62" fill="#F0FDFA" stroke="none"/>
+  <rect x="1265" y="604" width="40" height="62" fill="#4B3AD6"/>
+  <line x1="1265" y1="604" x2="1555" y2="604" stroke="#4B3AD6" stroke-width="2"/>
+  <line x1="1265" y1="666" x2="1555" y2="666" stroke="#4B3AD6" stroke-width="2"/>
+  <line x1="1265" y1="604" x2="1265" y2="666" stroke="#4B3AD6" stroke-width="2"/>
+  <text x="1285.0" y="639.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">D3</text>
+  <text x="1315" y="632.5" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">attendance &amp;</text>
+  <text x="1315" y="645.5" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">attendance_audit_logs</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1265" y="722" width="290" height="62" fill="#F0FDFA" stroke="none"/>
+  <rect x="1265" y="722" width="40" height="62" fill="#B45309"/>
+  <line x1="1265" y1="722" x2="1555" y2="722" stroke="#B45309" stroke-width="2"/>
+  <line x1="1265" y1="784" x2="1555" y2="784" stroke="#B45309" stroke-width="2"/>
+  <line x1="1265" y1="722" x2="1265" y2="784" stroke="#B45309" stroke-width="2"/>
+  <text x="1285.0" y="757.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">D5</text>
+  <text x="1315" y="750.5" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">notifications</text>
+  <text x="1315" y="763.5" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">(learner / reviewer alerts)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="285" y="390" width="225" height="58" fill="#F0FDFA" stroke="none"/>
+  <rect x="285" y="390" width="40" height="58" fill="#4B3AD6"/>
+  <line x1="285" y1="390" x2="510" y2="390" stroke="#4B3AD6" stroke-width="2"/>
+  <line x1="285" y1="448" x2="510" y2="448" stroke="#4B3AD6" stroke-width="2"/>
+  <line x1="285" y1="390" x2="285" y2="448" stroke="#4B3AD6" stroke-width="2"/>
+  <text x="305.0" y="423.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">D2</text>
+  <text x="335" y="423.0" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1B2150">learner_batches &amp; holidays</text>
+</g>
+<path d="M 194.0 240.0 L 285.0 240.0" fill="none" stroke="#15803D" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+<rect x="203.6" y="197.4" width="72.8" height="29.2" rx="5" fill="#FFFFFF" stroke="#86EFAC" stroke-width="0.9"/>
+<text x="240.0" y="209.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="700" fill="#15803D">Type, Dates,</text>
+<text x="240.0" y="220.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="700" fill="#15803D">Reason, Doc</text>
+<path d="M 510.0 240.0 L 600.0 240.0" fill="none" stroke="#15803D" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+<rect x="525.9" y="199.4" width="58.1" height="29.2" rx="5" fill="#FFFFFF" stroke="#86EFAC" stroke-width="0.9"/>
+<text x="555.0" y="211.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="700" fill="#15803D">Validated</text>
+<text x="555.0" y="222.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="700" fill="#15803D">Request</text>
+<path d="M 825.0 240.0 L 915.0 240.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowNavy)"/>
+<rect x="840.9" y="199.4" width="58.1" height="29.2" rx="5" fill="#FFFFFF" stroke="#CBD5E9" stroke-width="0.9"/>
+<text x="870.0" y="211.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="700" fill="#475569">Safe File</text>
+<text x="870.0" y="222.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="700" fill="#475569">Metadata</text>
+<path d="M 712.0 185.0 L 712.0 165.0 L 1265.0 165.0" fill="none" stroke="#64748B" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowNavy)"/>
+<rect x="881.2" y="143.1" width="209.6" height="17.8" rx="5" fill="#FFFFFF" stroke="#CBD5E9" stroke-width="0.9"/>
+<text x="986.0" y="154.9" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="700" fill="#475569">Write UUID File (delete if DB rollback)</text>
+<path d="M 398.0 390.0 L 398.0 295.0" fill="none" stroke="#4B3AD6" stroke-width="1.5" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowIndigo)"/>
+<rect x="356.7" y="329.4" width="82.6" height="29.2" rx="5" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="0.9"/>
+<text x="398.0" y="341.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="700" fill="#4B3AD6">Active Batch &amp;</text>
+<text x="398.0" y="352.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="700" fill="#4B3AD6">Working Days</text>
+<path d="M 1145.0 260.0 L 1265.0 260.0" fill="none" stroke="#15803D" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+<rect x="1181.0" y="223.5" width="47.9" height="29.0" rx="5" fill="#FFFFFF" stroke="#86EFAC" stroke-width="0.9"/>
+<text x="1205.0" y="235.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" fill="#15803D">INSERT</text>
+<text x="1205.0" y="246.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" fill="#15803D">pending</text>
+<path d="M 1110.0 295.0 L 1110.0 340.0 L 1218.0 340.0 L 1218.0 752.0 L 1265.0 752.0" fill="none" stroke="#B45309" stroke-width="1.3" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowAmber)"/>
+<rect x="1130.6" y="321.8" width="74.8" height="28.4" rx="5" fill="#FFFFFF" stroke="#FDE68A" stroke-width="0.9"/>
+<text x="1168.0" y="333.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.2" font-weight="700" fill="#B45309">Alert Admins/</text>
+<text x="1168.0" y="344.2" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.2" font-weight="700" fill="#B45309">Trainers</text>
+<path d="M 1265.0 399.0 L 535.0 399.0 L 535.0 280.0 L 510.0 280.0" fill="none" stroke="#1B2150" stroke-width="1.25" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowNavy)"/>
+<path d="M 535.0 399.0 L 535.0 580.0 L 510.0 580.0" fill="none" stroke="#1B2150" stroke-width="1.25" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowNavy)"/>
+<rect x="717.0" y="390.1" width="330.0" height="17.8" rx="5" fill="#FFFFFF" stroke="#CBD5E9" stroke-width="0.9"/>
+<text x="882.0" y="401.9" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="700" fill="#1B2150">past_date_policy &amp; leave_approval_authority (both / admin_only)</text>
+<path d="M 120.0 296.0 L 120.0 512.0 L 650.0 512.0 L 650.0 560.0" fill="none" stroke="#15803D" stroke-width="1.4" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+<rect x="304.7" y="503.1" width="174.5" height="17.8" rx="5" fill="#FFFFFF" stroke="#86EFAC" stroke-width="0.9"/>
+<text x="392.0" y="514.9" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="700" fill="#15803D">Cancel Own Pending Leave Request</text>
+<path d="M 194.0 612.0 L 285.0 612.0" fill="none" stroke="#0E948F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowTeal)"/>
+<path d="M 194.0 782.0 L 240.0 782.0 L 240.0 646.0 L 285.0 646.0" fill="none" stroke="#4B3AD6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowIndigo)"/>
+<rect x="210.9" y="691.6" width="58.1" height="40.8" rx="5" fill="#FFFFFF" stroke="#CBD5E9" stroke-width="0.9"/>
+<text x="240.0" y="703.2" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="700" fill="#1B2150">Approve /</text>
+<text x="240.0" y="714.8" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="700" fill="#1B2150">Reject +</text>
+<text x="240.0" y="726.4" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="700" fill="#1B2150">Remarks</text>
+<path d="M 510.0 616.0 L 600.0 616.0" fill="none" stroke="#4B3AD6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowIndigo)"/>
+<rect x="512.9" y="577.8" width="84.1" height="28.4" rx="5" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="0.9"/>
+<text x="555.0" y="589.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.2" font-weight="700" fill="#4B3AD6">No Self-Approve</text>
+<text x="555.0" y="600.2" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.2" font-weight="700" fill="#4B3AD6">No Overlap</text>
+<path d="M 825.0 616.0 L 915.0 616.0" fill="none" stroke="#15803D" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+<rect x="836.0" y="583.2" width="67.9" height="17.6" rx="5" fill="#FFFFFF" stroke="#86EFAC" stroke-width="0.9"/>
+<text x="870.0" y="594.8" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="700" fill="#15803D">If Approved</text>
+<path d="M 712.0 560.0 L 712.0 470.0 L 1240.0 470.0 L 1240.0 517.0 L 1265.0 517.0" fill="none" stroke="#0E948F" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowTeal)"/>
+<rect x="838.0" y="461.1" width="299.9" height="17.8" rx="5" fill="#FFFFFF" stroke="#99F6E4" stroke-width="0.9"/>
+<text x="988.0" y="472.9" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="700" fill="#0E948F">INSERT Decision History (approved / rejected / cancelled)</text>
+<path d="M 712.0 674.0 L 712.0 760.0 L 1265.0 760.0" fill="none" stroke="#B45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowAmber)"/>
+<rect x="888.7" y="751.0" width="198.7" height="18.0" rx="5" fill="#FFFFFF" stroke="#FDE68A" stroke-width="0.9"/>
+<text x="988.0" y="763.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="9" font-weight="700" fill="#B45309">Notify Learner of Decision &amp; Remarks</text>
+<path d="M 1145.0 634.0 L 1265.0 634.0" fill="none" stroke="#4B3AD6" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowIndigo)"/>
+<rect x="1166.5" y="595.5" width="77.0" height="29.0" rx="5" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="0.9"/>
+<text x="1205.0" y="607.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" fill="#4B3AD6">Mark on_leave</text>
+<text x="1205.0" y="618.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" fill="#4B3AD6">+ Audit Log</text>
+
+  <rect x="285" y="836" width="1270" height="106" rx="12" fill="#F6F8FD" stroke="#CBD5E9" stroke-width="1.2"/>
+  <text x="920" y="864" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#1B2150">Leave Lifecycle State Rules (Enforced in app/services/leave_service.py)</text>
+  <rect x="315" y="882" width="140" height="36" rx="8" fill="#FEF3DC" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="385" y="905" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#92400E">PENDING</text>
+  <line x1="455" y1="900" x2="515" y2="900" stroke="#1B2150" stroke-width="1.6" marker-end="url(#arrowNavy)"/>
+  <text x="485" y="893" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="9" font-weight="700" fill="#64748B">or</text>
+  <rect x="515" y="882" width="190" height="36" rx="8" fill="#E7F8EE" stroke="#15803D" stroke-width="1.5"/>
+  <text x="610" y="905" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#15803D">APPROVED &rarr; on_leave</text>
+  <text x="720" y="904" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#64748B">/</text>
+  <rect x="735" y="882" width="150" height="36" rx="8" fill="#FEEAEA" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="810" y="905" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#991B1B">REJECTED</text>
+  <text x="900" y="904" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#64748B">/</text>
+  <rect x="915" y="882" width="160" height="36" rx="8" fill="#EEF0F6" stroke="#64748B" stroke-width="1.5"/>
+  <text x="995" y="905" text-anchor="middle" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#334155">CANCELLED (Owner)</text>
+  <text x="1105" y="896" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#1B2150">Guards:</text>
+  <text x="1105" y="911" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="9.8" fill="#64748B">• No overlapping approved/pending leaves</text>
+  <text x="1105" y="924" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="9.8" fill="#64748B">• Approved/Rejected cannot be edited/cancelled</text>
+
+
+  <!-- DFD Notation Legend -->
+  <rect x="36" y="1028" width="1528" height="46" rx="10" fill="#F6F8FD" stroke="#CBD5E9" stroke-width="1"/>
+  <rect x="64" y="1039" width="38" height="24" rx="2" fill="#FFFFFF" stroke="#1B2150" stroke-width="2"/>
+  <rect x="64" y="1039" width="38" height="5" fill="#1B2150"/>
+  <text x="112" y="1055" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#1B2150">External Entity</text>
+
+  <rect x="242" y="1038" width="44" height="26" rx="7" fill="#FFFFFF" stroke="#4B3AD6" stroke-width="2"/>
+  <rect x="242" y="1038" width="44" height="9" rx="3" fill="#4B3AD6"/>
+  <text x="296" y="1055" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#1B2150">Process (Numbered)</text>
+
+  <rect x="448" y="1039" width="46" height="24" fill="#F0FDFA"/>
+  <rect x="448" y="1039" width="16" height="24" fill="#0E948F"/>
+  <line x1="448" y1="1039" x2="494" y2="1039" stroke="#0E948F" stroke-width="1.8"/>
+  <line x1="448" y1="1063" x2="494" y2="1063" stroke="#0E948F" stroke-width="1.8"/>
+  <line x1="448" y1="1039" x2="448" y2="1063" stroke="#0E948F" stroke-width="1.8"/>
+  <text x="504" y="1055" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#1B2150">Data Store (MySQL / Uploads)</text>
+
+  <line x1="704" y1="1051" x2="752" y2="1051" stroke="#1B2150" stroke-width="1.8" marker-end="url(#arrowNavy)"/>
+  <text x="762" y="1055" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#1B2150">Data Flow (Labeled Packet)</text>
+
+  <text x="1546" y="1055" text-anchor="end" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="10.5" fill="#64748B">Notation: Gane-Sarson DFD Standard</text>
+
+
+  <!-- Footer -->
+  <line x1="34" y1="1085" x2="1566" y2="1085" stroke="#CBD5E9" stroke-width="1"/>
+  <text x="36" y="1103" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" fill="#64748B">Figure 2D: DFD Level 2 — Leave Management Workflow (decomposition of Process 4.0; app/services/leave_service.py).</text>
+  <text x="1564" y="1103" text-anchor="end" font-family="Segoe UI, Inter, Arial, Helvetica, sans-serif" font-size="11" fill="#64748B">Format: ISO A4 Landscape | Source: BRD &amp; Project Codebase</text>
+</svg>

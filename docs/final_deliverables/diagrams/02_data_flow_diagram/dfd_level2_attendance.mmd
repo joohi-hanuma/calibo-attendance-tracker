@@ -1,0 +1,26 @@
+flowchart LR
+    Trainer["Trainer"]
+    Admin["Admin"]
+    Learner["Learner"]
+
+    P31["3.1 Verify Role, Batch & Scope"]
+    P32["3.2 Load Active Learners & Leave Locks"]
+    P33["3.3 Validate Status, Window & Half-Day"]
+    P34["3.4 Save Attendance (Unique Upsert)"]
+    P35["3.5 Write Audit Log Entry"]
+    P36["3.6 Calculate Attendance % (BRD)"]
+
+    D2[("D2: batches / *_batches / holidays")]
+    D3a[("D3a: attendance")]
+    D3b[("D3b: attendance_audit_logs")]
+    D4[("D4: leave_applications")]
+    D6[("D6: system_settings")]
+
+    Trainer & Admin --> P31 --> P32 --> P33 --> P34
+    D2 --> P31 & P32
+    D4 -->|"Approved/Pending Locks"| P32
+    D6 -->|"correction_days"| P33
+    D6 -->|"late_counts_as_present"| P36
+    P34 <--> D3a
+    P34 --> P35 --> D3b
+    D3a --> P36 --> Learner

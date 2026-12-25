@@ -1,0 +1,120 @@
+@startuml Calibo_Use_Case_Diagram
+left to right direction
+skinparam shadowing false
+skinparam packageStyle rectangle
+skinparam actorStyle awesome
+
+actor "Admin\n(Full Academy)" as Admin #4B3AD6
+actor "Trainer\n(Assigned Batches)" as Trainer #0E948F
+actor "Learner\n(Personal Scope)" as Learner #15803D
+
+rectangle "Calibo AI Academy – Attendance & Leave Tracking System" {
+  package "Common & Authentication" {
+    usecase "UC-01: Login / Logout" as UC01
+    usecase "UC-02: Forgot / Reset Password" as UC02
+    usecase "UC-03: Change Password" as UC03
+    usecase "UC-04: View / Update Profile" as UC04
+    usecase "UC-05: View & Read Notifications" as UC05
+  }
+  package "Admin Academy Management" {
+    usecase "UC-06: View Admin Dashboard" as UC06
+    usecase "UC-07: Manage Batches (CRUD / Status)" as UC07
+    usecase "UC-08: Manage Trainers" as UC08
+    usecase "UC-09: Manage Learners" as UC09
+    usecase "UC-10: Assign Trainers to Batches" as UC10
+    usecase "UC-11: Assign / Transfer Learners\n(Preserve History)" as UC11
+    usecase "UC-12: Manage Holidays / Off Days" as UC12
+    usecase "UC-13: Configure Academy Policies" as UC13
+    usecase "UC-14: Audit-Log Attendance Correction" as UC14
+  }
+  package "Attendance & Leave Processing" {
+    usecase "UC-15: View Trainer Dashboard" as UC15
+    usecase "UC-16: View Assigned Batches & Learners" as UC16
+    usecase "UC-17: Mark Daily Attendance" as UC17
+    usecase "UC-18: View Attendance History" as UC18
+    usecase "UC-19: Approve / Reject Leave (+ Remarks)*" as UC19
+    usecase "UC-20: Sync Approved Leave to Attendance" as UC20
+    usecase "UC-21: Recalculate Attendance %" as UC21
+  }
+  package "Learner Self-Service" {
+    usecase "UC-22: View Learner Dashboard" as UC22
+    usecase "UC-23: View Attendance & Monthly Calendar" as UC23
+    usecase "UC-24: Apply for Leave (Full / Half Day)" as UC24
+    usecase "UC-25: Upload Supporting Document" as UC25
+    usecase "UC-26: View Leave History & Remarks" as UC26
+    usecase "UC-27: Cancel Pending Leave" as UC27
+  }
+  package "Reports & Exports" {
+    usecase "UC-28: Daily & Monthly Reports" as UC28
+    usecase "UC-29: Batch-wise Reports" as UC29
+    usecase "UC-30: Individual Learner Report" as UC30
+    usecase "UC-31: Export CSV / Excel" as UC31
+  }
+}
+
+' Common access
+Admin --> UC01
+Admin --> UC02
+Admin --> UC03
+Admin --> UC04
+Admin --> UC05
+Trainer --> UC01
+Trainer --> UC02
+Trainer --> UC03
+Trainer --> UC04
+Trainer --> UC05
+Learner --> UC01
+Learner --> UC02
+Learner --> UC03
+Learner --> UC04
+Learner --> UC05
+
+' Admin scope
+Admin --> UC06
+Admin --> UC07
+Admin --> UC08
+Admin --> UC09
+Admin --> UC10
+Admin --> UC11
+Admin --> UC12
+Admin --> UC13
+Admin --> UC14
+Admin --> UC17
+Admin --> UC19
+Admin --> UC28
+Admin --> UC29
+Admin --> UC30
+
+' Trainer scope
+Trainer --> UC15
+Trainer --> UC16
+Trainer --> UC17
+Trainer --> UC18
+Trainer --> UC19
+Trainer --> UC28
+Trainer --> UC29
+Trainer --> UC30
+
+' Learner scope
+Learner --> UC22
+Learner --> UC23
+Learner --> UC24
+Learner --> UC26
+Learner --> UC27
+Learner --> UC30
+
+' UML include / extend
+UC19 ..> UC20 : <<include>>
+UC20 ..> UC21 : <<include>>
+UC17 ..> UC21 : <<include>>
+UC14 ..> UC21 : <<include>>
+UC25 ..> UC24 : <<extend>>
+UC31 ..> UC28 : <<extend>>
+UC31 ..> UC29 : <<extend>>
+UC31 ..> UC30 : <<extend>>
+
+note bottom of UC19
+  *Trainer leave approval is allowed only when
+  system_settings.leave_approval_authority = 'both'.
+end note
+@enduml

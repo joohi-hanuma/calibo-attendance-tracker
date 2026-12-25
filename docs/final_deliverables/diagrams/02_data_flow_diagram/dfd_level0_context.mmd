@@ -1,0 +1,9 @@
+flowchart LR
+    Admin["Admin"] -->|"Login, Batches, Users,\nTransfers, Holidays, Policies,\nCorrections, Leave Decisions"| P0(("0\nCalibo AI Academy\nAttendance & Leave\nTracking System"))
+    P0 -->|"Academy KPIs, Trend,\nAudit Logs, Reports (CSV/XLSX)"| Admin
+
+    Trainer["Trainer"] -->|"Login, Daily Attendance,\nWindow Edits, Leave Decisions"| P0
+    P0 -->|"Assigned Batches, Rosters,\nLeave Requests, Batch Reports"| Trainer
+
+    Learner["Learner"] -->|"Login, Profile, Leave Request\n+ Doc, Cancel Pending"| P0
+    P0 -->|"Dashboard, Calendar, %\nLeave Status, Alerts, Report"| Learner
